@@ -149,7 +149,11 @@ CREATE TABLE contact_submissions (
 | Background | `#F8FAFC` | Section backgrounds |
 | White | `#FFFFFF` | Cards, content areas |
 
-## 📱 Sections
+## 📖 About
+
+WanderGulf is a UAE-based travel and tourism platform led by <strong>Mr. Ahmed Khalifa</strong>. With years of experience in the Gulf travel industry, we curate exclusive experiences — from luxury desert safaris and cultural tours to premium hotel stays and adventure activities across the Arabian Gulf.
+
+Our mission is simple: make every journey memorable. Whether it's a sunset dune safari in Dubai, a pearl diving heritage trip in Doha, or a VIP stay at a world-renowned resort — WanderGulf brings the best of the Region to your fingertips.
 
 1. **Hero** — Full-screen banner with call-to-action and enquiry form
 2. **Services** — Travel services and offerings
