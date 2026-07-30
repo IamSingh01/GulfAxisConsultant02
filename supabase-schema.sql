@@ -1,4 +1,4 @@
--- Supabase schema for Gulf Apex Consultancy
+-- Supabase schema for WanderGulf
 -- Run this in your Supabase SQL Editor
 
 -- 1. Enquiries table (Modal / Home page enquiries)

@@ -1,42 +1,45 @@
-# VisitUAE - UAE Tourism Website
+# WanderGulf — Arabian Gulf Travel & Tourism Website
 
-A stunning, modern tourism website for the United Arab Emirates built with React, Vite, Tailwind CSS, and Framer Motion. Features Firebase and Supabase integration ready for backend connectivity.
+A stunning, modern travel and tourism website for the Arabian Gulf built with React, Vite, Tailwind CSS, and Framer Motion. Features Firebase and Supabase integration ready for backend connectivity.
 
-![UAE Tourism](https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200)
+![WanderGulf](https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200)
 
 ## ✨ Features
 
-- 🎨 **Modern Design** - Clean, minimal aesthetic with amber/gold accent colors
-- 📱 **Fully Responsive** - Optimized for all screen sizes (mobile, tablet, desktop)
-- 🎬 **Smooth Animations** - Powered by Framer Motion
-- 🎠 **Interactive Carousels** - Testimonials and experiences using Embla Carousel
-- 🔥 **Firebase Ready** - Configuration file included
-- 🚀 **Supabase Ready** - Client setup and helper functions included
-- 📊 **Mock Data** - Sample data for destinations, hotels, and experiences
-- ⚡ **Fast Performance** - Built with Vite for optimal build times
+- 🎨 **Modern Design** — Clean, luxury aesthetic with amber/gold accent colors
+- 📱 **Fully Responsive** — Optimized for all screen sizes (mobile, tablet, desktop)
+- 🎬 **Smooth Animations** — Powered by Framer Motion
+- 🎠 **Interactive Carousels** — Testimonials and experiences using Embla Carousel
+- 🔥 **Firebase Ready** — Configuration file included
+- 🚀 **Supabase Ready** — Client setup and helper functions included
+- 📊 **Mock Data** — Sample data for destinations, hotels, experiences, and services
+- ⚡ **Fast Performance** — Built with Vite for optimal build times
+- 💬 **WhatsApp Integration** — All enquiry and booking flows route through WhatsApp
+- 🌍 **Multi-Currency** — Switch between AED, USD, and INR
+- 🌙 **Dark Mode** — Toggle between light and dark themes
 
 ## 🏗️ Project Structure
 
 ```
 src/
 ├── App.tsx                 # Main application component
-├── main.tsx               # Entry point
+├── main.tsx                # Entry point
 ├── types/
-│   └── index.ts           # TypeScript type definitions
+│   └── index.ts            # TypeScript type definitions
 ├── data/
-│   └── mockData.ts        # Sample tourism data
+│   └── mockData.ts         # Sample tourism data
 ├── config/
-│   ├── firebase.ts        # Firebase configuration
-│   └── supabase.ts        # Supabase configuration
+│   ├── firebase.ts         # Firebase configuration
+│   └── supabase.ts         # Supabase configuration
 └── utils/
-    └── cn.ts              # Tailwind class merging utility
+    └── cn.ts               # Tailwind class merging utility
 ```
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-- Node.js 18+ 
+- Node.js 18+
 - npm or yarn
 
 ### Installation
@@ -148,13 +151,14 @@ CREATE TABLE contact_submissions (
 
 ## 📱 Sections
 
-1. **Hero** - Full-screen banner with call-to-action
-2. **Destinations** - Filterable grid of UAE destinations
-3. **Experiences** - Curated activities and tours
-4. **Hotels** - Featured luxury accommodations
-5. **Testimonials** - Customer reviews carousel
-6. **Contact** - Contact form and information
-7. **Footer** - Links and newsletter signup
+1. **Hero** — Full-screen banner with call-to-action and enquiry form
+2. **Services** — Travel services and offerings
+3. **Destinations** — Filterable grid of Gulf destinations
+4. **Experiences** — Curated activities and tours
+5. **Hotels** — Featured luxury accommodations
+6. **About** — Company overview and stats
+7. **Contact** — Contact form and information
+8. **Footer** — Links, contact info, and copyright
 
 ## 🛠️ Technologies
 
@@ -181,7 +185,9 @@ Edit `src/data/mockData.ts` to add new destinations:
   image: 'image-url',
   rating: 4.8,
   reviews: 1000,
-  price: 200,
+  priceUSD: 200,
+  priceAED: 735,
+  priceINR: 16800,
   duration: '3 hours',
   category: 'culture',
   highlights: ['Feature 1', 'Feature 2'],
@@ -220,4 +226,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Made with ❤️ for the UAE
+Made with ❤️ for the Gulf
